@@ -13,6 +13,15 @@ Al crear un buscador, Google le brindará un ID de buscador único junto con su 
 
 Al acceder a la configuración del buscador, podrá varios parámetros como el nombre, descripción, idioma, etc. Una configuración muy importante es incorporar los sitios web en donde se realizaran las búsquedas para que así se pueda pre-filtrar los resultados por sitios específicos.
 
+Actualmente los sitios con los que se trabaja son:
+
+* https://diariocronica.com.ar
+* https://www.eldiarioweb.com
+* https://www.diariojornada.com.ar
+* https://www.elpatagonico.com
+* https://www.elchubut.com.ar
+
+
 ## Instalación
 
 1. Clonar el proyecto `https://github.com/emanuelbalcazar/tesina.git`.
