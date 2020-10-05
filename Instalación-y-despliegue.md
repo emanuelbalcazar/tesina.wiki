@@ -5,6 +5,14 @@
 * PostgreSQL [Página de descarga](https://www.postgresql.org/download/)
 * AdonisJS [Página de descarga](https://adonisjs.com/)
 
+## Preparación
+
+El sistema hace uso del buscador personalizado de Google, para ello deberá crear un buscador en [https://cse.google.com/cse/all](https://cse.google.com/cse/all).
+
+Al crear un buscador, Google le brindará un ID de buscador único junto con su key necesarios para poder hacer uso del mismo desde llamadas http. Dichos datos deben ser incorporados en el .env de `search-engine` para poder ejecutar las búsquedas.
+
+Al acceder a la configuración del buscador, podrá varios parámetros como el nombre, descripción, idioma, etc. Una configuración muy importante es incorporar los sitios web en donde se realizaran las búsquedas para que así se pueda pre-filtrar los resultados por sitios específicos.
+
 ## Instalación
 
 1. Clonar el proyecto `https://github.com/emanuelbalcazar/tesina.git`.
@@ -13,7 +21,7 @@
 
 ## Despliegue
 
-1. Crear el archivo .env en las carpetas `server`, `search-engine` y `crawl-extractors`, utilizar el `.env.example` como ejemplo completando los datos indicados en cada ejemplo incluyendo los parametros de conexión a la base de datos.
+1. Crear el archivo .env en las carpetas `server`, `search-engine` y `crawl-extractors`, utilizar el `.env.example` como ejemplo completando los datos indicados en cada ejemplo incluyendo los parametros de conexión a la base de datos y la key de.
 2. Ejecutar el comando `./tesina.sh install` para instalar las dependencias de nodejs en todas las aplicaciones.
 3. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos.
 4. Ejecutar el comando `./tesina.sh seed` para cargar la base de datos con los datos iniciales necesarios para el funcionamiento de las aplicaciones.
