@@ -1,0 +1,2 @@
+Bienvenido a la Wiki!
+
