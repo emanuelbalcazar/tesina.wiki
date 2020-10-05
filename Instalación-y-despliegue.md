@@ -12,5 +12,5 @@
 
 ## Despliegue
 
-1. Crear el archivo .env en las carpetas `server`, `search-engine` y `crawl-extractors`, utilizar el `.env.example` como ejemplo.
+1. Crear el archivo .env en las carpetas `server`, `search-engine` y `crawl-extractors`, utilizar el `.env.example` como ejemplo completando los datos indicados en cada ejemplo.
 2. Ejecutar el comando `npm start` en cada una de las carpetas `server`, `search-engine` y `crawl-extractors` para levantar las aplicaciones.
