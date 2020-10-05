@@ -26,15 +26,14 @@ Actualmente los sitios con los que se trabaja son:
 
 1. Clonar el proyecto `https://github.com/emanuelbalcazar/tesina.git`.
 2. Moverse a la carpeta raiz del proyecto `cd tesina`.
-3. Ejecutar `npm install` en las carpetas `server`, `search-engine` y `crawl-extractors`.
+3. Ejecutar el comando `./tesina.sh install` para instalar las dependencias de nodejs en todas las aplicaciones.
 
 ## Despliegue
 
 1. Crear el archivo .env en las carpetas `server`, `search-engine` y `crawl-extractors`, utilizar el `.env.example` como ejemplo completando los datos indicados en cada ejemplo incluyendo los parametros de conexión a la base de datos, conexión a RabbitMQ y claves de Google CSE.
-2. Ejecutar el comando `./tesina.sh install` para instalar las dependencias de nodejs en todas las aplicaciones.
-3. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos.
-4. Ejecutar el comando `./tesina.sh seed` para cargar la base de datos con los datos iniciales necesarios para el funcionamiento de las aplicaciones.
-5. Ejecutar el comando `npm start` en las carpetas `server`, `search-engine` y `crawl-extractors` para levantar cada aplicación.
+2. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos.
+3. Ejecutar el comando `./tesina.sh seed` para cargar la base de datos con los datos iniciales necesarios para el funcionamiento de las aplicaciones.
+4. Ejecutar el comando `npm start` en las carpetas `server`, `search-engine` y `crawl-extractors` para levantar cada aplicación.
 
 ## Verificación
 
