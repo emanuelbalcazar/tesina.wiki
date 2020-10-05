@@ -36,3 +36,11 @@ Actualmente los sitios con los que se trabaja son:
 4. Ejecutar el comando `./tesina.sh seed` para cargar la base de datos con los datos iniciales necesarios para el funcionamiento de las aplicaciones.
 5. Ejecutar el comando `npm start` en las carpetas `server`, `search-engine` y `crawl-extractors` para levantar cada aplicación.
 
+## Verificación
+
+Para verificar si las aplicaciones están ejecutando, acceda desde el navegador a las siguientes rutas por defecto de las aplicaciones para comprobar si su api rest se encuentra activa.
+
+* Server `http://127.0.0.1:8000/`
+* Search Engine `http://127.0.0.1:8001/api/`
+* Crawl Extractors `http://127.0.0.1:8002/api/`
+
