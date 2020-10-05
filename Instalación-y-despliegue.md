@@ -30,7 +30,7 @@ Actualmente los sitios con los que se trabaja son:
 
 ## Despliegue
 
-1. Crear el archivo .env en las carpetas `server`, `search-engine` y `crawl-extractors`, utilizar el `.env.example` como ejemplo completando los datos indicados en cada ejemplo incluyendo los parametros de conexión a la base de datos y la key de.
+1. Crear el archivo .env en las carpetas `server`, `search-engine` y `crawl-extractors`, utilizar el `.env.example` como ejemplo completando los datos indicados en cada ejemplo incluyendo los parametros de conexión a la base de datos, conexión a RabbitMQ y claves de Google CSE.
 2. Ejecutar el comando `./tesina.sh install` para instalar las dependencias de nodejs en todas las aplicaciones.
 3. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos.
 4. Ejecutar el comando `./tesina.sh seed` para cargar la base de datos con los datos iniciales necesarios para el funcionamiento de las aplicaciones.
