@@ -1,1 +1,1 @@
-Welcome to the tesina wiki!
+Bienvenido a la wiki!
