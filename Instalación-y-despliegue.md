@@ -11,7 +11,9 @@ El sistema hace uso del buscador personalizado de Google, para ello deberá crea
 
 Al crear un buscador, Google le brindará un ID de buscador único junto con su key necesarios para poder hacer uso del mismo desde llamadas http. Dichos datos deben ser incorporados en el .env de `search-engine` para poder ejecutar las búsquedas.
 
-Al acceder a la configuración del buscador, podrá varios parámetros como el nombre, descripción, idioma, etc. Una configuración muy importante es incorporar los sitios web en donde se realizaran las búsquedas para que así se pueda pre-filtrar los resultados por sitios específicos.
+Al acceder a la configuración del buscador, podrá ver varios parámetros como el nombre, descripción, idioma, etc. Una configuración muy importante es incorporar los sitios web en donde se realizaran las búsquedas para que así se pueda pre-filtrar los resultados por sitios específicos.
+
+![Google CSE Config](https://github.com/emanuelbalcazar/tesina/blob/master/documentacion/imagenes/google-cse-config.png)
 
 Actualmente los sitios con los que se trabaja son:
 
