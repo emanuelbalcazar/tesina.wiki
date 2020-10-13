@@ -16,6 +16,8 @@ Al crear un buscador, Google le brindará un ID de buscador único junto con su 
 
 Al acceder a la configuración del buscador, podrá ver varios parámetros como el nombre, descripción, idioma, etc. Una configuración muy importante es incorporar los sitios web en donde se realizaran las búsquedas para que así se pueda pre-filtrar los resultados por sitios específicos.
 
+**IMPORTANTE:** si usa la versión gratuita, solo podrá realizar 100 búsquedas por día, en cambio si posee la versión paga, podrá realizar una mayor cantidad de búsquedas. Este factor es importante ya que determina cual es el limite de búsquedas diarias que deberá configurar en la base de datos (ver las siguientes secciones sobre como se configura).
+
 ![Google CSE Config](https://github.com/emanuelbalcazar/tesina/blob/master/documentacion/imagenes/google-cse-config.png)
 
 Actualmente los sitios con los que se trabaja son:
