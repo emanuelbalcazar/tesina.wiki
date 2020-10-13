@@ -30,7 +30,7 @@ Actualmente los sitios con los que se trabaja son:
 
 ### Configurar RabbitMQ
 
-Las aplicaciones hacen uso de RabbitMQ para comunicarse entre si, para ello deberá realizar las siguientes configuraciones:
+Las aplicaciones hacen uso de RabbitMQ para comunicarse entre si, para ello deberá utilizar los siguientes comandos (quizás como root):
 
 1. Crear el virtualhost `tesina` con el comando: `rabbitmqctl add_vhost tesina`
 2. Verificar que efectivamente el virtualhost fue creado con: `rabbitmqctl list_vhosts`
@@ -57,4 +57,15 @@ Para verificar si las aplicaciones están ejecutando, acceda desde el navegador 
 * Search Engine `http://127.0.0.1:8001/api/`
 * Crawl Extractors `http://127.0.0.1:8002/api/`
 
-En cualquier caso, las aplicaciones mostraran un mensaje al comenzar su ejecución indicando que workers estan activos, esta es otra manera de verificar que las aplicaciones estan ejecutando y lograron conectarse a RabbitMQ.
+En cualquier caso, las aplicaciones mostraran un mensaje al comenzar su ejecución indicando que workers están activos, esta es otra manera de verificar que las aplicaciones están ejecutando y lograron conectarse a RabbitMQ.
+
+## Configuraciones adicionales
+
+Al seguir todos los pasos previos, el servidor creará en la base de datos una tabla de configuraciones relacionadas con el planificador y los request limite para los workers, así como la cantidad de workers disponibles. Estas configuraciones se pueden modificar si lo desea accediendo con el script y comando `./tesina.sh config` en donde puede configurar:
+
+* [requestCount] - Cantidad de request realizados en el dia - un contador que muestra cuantos request se van realizando entre todos los workers, se resetea cuando todos los workers cumplen con su cuota diaria de requests.
+* [requestLimit] - Cantidad de request limite por dia - utilice esta configuración para setear cuantos request se pueden realizar por cada día, tenga en cuenta es este valor se divide en partes iguales entre todos los workers para definir la cuota de request de cada uno.
+* [workers] - Cantidad de workers disponibles - por defecto ya incluye todos los workers del sistema, en caso de incorporar nuevos workers deberá actualizar este valor. Esta configuración es importante ya que es utilizada para dividir la cantidad de request por cada worker por lo que su valor debe ser siempre el correcto.
+* [scheduleOnStart] - ¿Iniciar planificador al iniciar el servidor? - esta configuración le permite habilitar o deshabilitar el planificador al iniciar el servidor.
+* [scheduleEvery] - Periodicidad del planificador para el envió de ecuaciones - indica en forma de notación crontab cada cuanto el planificador debe enviar las ecuaciones a RabbitMQ para ser ejecutadas, por defecto el planificador debe ejecutar una vez al día cuando los workers hayan acabado su cuota diaria de requests.
+* [nextDayCron] - Notacion Cron de ejecución una vez por día - notación que indica en formato de crontab cuando es una ejecución diaria, solo se guarda en caso de necesitar reemplazar el valor del [scheduleEvery] pero por el momento no se hace uso de esta configuración.
