@@ -18,7 +18,7 @@ Al acceder a la configuración del buscador, podrá ver varios parámetros como 
 
 **IMPORTANTE:** si usa la versión gratuita, solo podrá realizar 100 búsquedas por día, en cambio si posee la versión paga, podrá realizar una mayor cantidad de búsquedas. Este factor es importante ya que determina cual es el limite de búsquedas diarias que deberá configurar en la base de datos (ver las siguientes secciones sobre como se configura).
 
-![Google CSE Config](https://github.com/emanuelbalcazar/tesina/blob/master/documentacion/imagenes/google-cse-config.png)
+![Google CSE Config](https://github.com/emanuelbalcazar/tesina/blob/master/archivos/imagenes/google-cse-config.png)
 
 Actualmente los sitios con los que se trabaja son:
 
@@ -67,7 +67,7 @@ En cualquier caso, las aplicaciones mostraran un mensaje al comenzar su ejecuci�
 
 Al seguir todos los pasos previos, el servidor creará en la base de datos una tabla de configuraciones relacionadas con el planificador y los request limite para los workers, así como la cantidad de workers disponibles. Estas configuraciones se pueden modificar si lo desea accediendo con el script y comando `./tesina.sh config` en donde puede configurar:
 
-![Server Config](https://github.com/emanuelbalcazar/tesina/blob/master/documentacion/imagenes/configuracion-server.png)
+![Server Config](https://github.com/emanuelbalcazar/tesina/blob/master/archivos/imagenes/configuracion-server.png)
 
 
 * [requestCount] - Cantidad de request realizados en el dia - un contador que muestra cuantos request se van realizando entre todos los workers, se resetea cuando todos los workers cumplen con su cuota diaria de requests.
