@@ -6,6 +6,15 @@
 * AdonisJS [Página de descarga](https://adonisjs.com/)
 * (Opcional) forever: `npm install -g forever`
 
+### Instalar Python 3
+El proyecto hace uso de python 3 para el funcionamiento del NLP, para ello debera tener instalador python 3 en su sistema.
+
+1. Instalar python 3: `apt-get install python3.8`
+2. Actualizar pip: `python3 -m pip install --upgrade pip`
+3. Instalar virtualenv: `pip3 install virtualenv`
+4. En la carpeta `nlp` crear el virtualenv con el comando: `virtualenv venv`
+5. En caso de error "setuptools pip failed with error code 1` error" ejecutar: `pip3 install --upgrade setuptools` 
+
 ## Preparación
 
 ### Configurar Google CSE
@@ -39,15 +48,6 @@ Las aplicaciones hacen uso de RabbitMQ para comunicarse entre si, para ello debe
 2. Verificar que efectivamente el virtualhost fue creado con: `rabbitmqctl list_vhosts`
 3. Agregar el usuario de RabbitMQ por defecto al virtualhost con todos los permisos: `rabbitmqctl set_permissions -p tesina guest ".*" ".*" ".*"`
 
-### Instalar Python 3
-El proyecto hace uso de python 3 para el funcionamiento del NLP, para ello debera tener instalador python 3 en su sistema.
-
-1. Instalar python 3: `apt-get install python3.8`
-2. Actualizar pip: `python3 -m pip install --upgrade pip`
-3. Instalar virtualenv: `pip3 install virtualenv`
-4. En la carpeta `nlp` crear el virtualenv con el comando: `virtualenv venv`
-5. En caso de error "setuptools pip failed with error code 1` error" ejecutar: `pip3 install --upgrade setuptools` 
-
 ## Instalación
 
 1. Clonar el proyecto `https://github.com/emanuelbalcazar/tesina.git`.
@@ -60,7 +60,7 @@ El proyecto hace uso de python 3 para el funcionamiento del NLP, para ello deber
 2. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos.
 3. Ejecutar el comando `./tesina.sh seed` para cargar la base de datos con los datos iniciales necesarios para el funcionamiento de las aplicaciones.
 4. Ejecutar el comando `./tesina.sh forever:startall` para levantar todas las aplicaciones con forever.
-5. (Opcional) si no desea usar forever, puede ejecutar `npm start` en las carpetas `crawl-extractors`, `search-engine` y `server`.
+5. (Opcional) si no desea usar forever, puede ejecutar `npm start` en las carpetas `crawl-extractors`, `search-engine`, `server` y `client`.
 
 ## Verificación
 
