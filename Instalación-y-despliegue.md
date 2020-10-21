@@ -54,6 +54,11 @@ Las aplicaciones hacen uso de RabbitMQ para comunicarse entre si, para ello debe
 1. Clonar el proyecto `https://github.com/emanuelbalcazar/tesina.git`.
 2. Moverse a la carpeta raiz del proyecto `cd tesina`.
 3. Ejecutar el comando `./tesina.sh install` para instalar las dependencias de nodejs en todas las aplicaciones.
+4. En el caso del nlp es diferente, debera moverse a la carpeta **nlp** y ejecutar los siguientes comandos:
+
+> Activar el virtualenv con: `source venv/bin/activate`
+> Instalar las dependencias con: `pip install`-r requirements.txt`
+> Descargar las librerias y corpus necesarios con: `python download.py`
 
 ## Despliegue
 
