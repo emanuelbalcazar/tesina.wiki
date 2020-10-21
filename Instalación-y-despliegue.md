@@ -49,6 +49,10 @@ Las aplicaciones hacen uso de RabbitMQ para comunicarse entre si, para ello debe
 2. Verificar que efectivamente el virtualhost fue creado con: `rabbitmqctl list_vhosts`
 3. Agregar el usuario de RabbitMQ por defecto al virtualhost con todos los permisos: `rabbitmqctl set_permissions -p tesina guest ".*" ".*" ".*"`
 
+### Configurar archivos .env
+Crear el archivo .env en las carpetas `server`, `search-engine` y `crawl-extractors`, utilizar el `.env.example` como ejemplo completando los datos indicados incluyendo los parametros de conexión a la base de datos, conexión a RabbitMQ y claves de Google CSE previamente obtenidas.
+Si todos los datos fueron completados, las aplicaciones deberían poder ejecutarse sin problemas.
+
 ## Instalación
 
 1. Clonar el proyecto `https://github.com/emanuelbalcazar/tesina.git`.
@@ -60,13 +64,13 @@ Las aplicaciones hacen uso de RabbitMQ para comunicarse entre si, para ello debe
 - Instalar las dependencias con: `pip install`-r requirements.txt`
 - Descargar las librerias y corpus necesarios con: `python download.py`
 
+5. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos.
+6. Ejecutar el comando `./tesina.sh seed` para cargar la base de datos con los datos iniciales necesarios para el funcionamiento de las aplicaciones.
+
 ## Despliegue
 
-1. Crear el archivo .env en las carpetas `server`, `search-engine` y `crawl-extractors`, utilizar el `.env.example` como ejemplo completando los datos indicados en cada ejemplo incluyendo los parametros de conexión a la base de datos, conexión a RabbitMQ y claves de Google CSE previamente obtenidas.
-2. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos.
-3. Ejecutar el comando `./tesina.sh seed` para cargar la base de datos con los datos iniciales necesarios para el funcionamiento de las aplicaciones.
-4. Ejecutar el comando `./tesina.sh forever:startall` para levantar todas las aplicaciones con forever.
-5. (Opcional) si no desea usar forever, puede ejecutar `npm start` en las carpetas `crawl-extractors`, `search-engine`, `server` y `client`.
+1. Ejecutar el comando `./tesina.sh forever:startall` para levantar todas las aplicaciones con forever.
+2. (Opcional) si no desea usar forever, puede ejecutar `npm start` en las carpetas `crawl-extractors`, `search-engine`, `server` y `client`.
 
 ## Verificación
 
