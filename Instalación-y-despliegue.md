@@ -67,10 +67,10 @@ Las aplicaciones hacen uso de RabbitMQ para comunicarse entre si, para ello debe
 
 Para verificar si las aplicaciones están ejecutando, acceda desde el navegador a las siguientes rutas por defecto de las aplicaciones para comprobar si su api rest se encuentra activa.
 
-* Server `http://127.0.0.1:8000/`
-* Search Engine `http://127.0.0.1:8001/api/`
-* Crawl Extractors `http://127.0.0.1:8002/api/`
-* Client ``http://localhost:8080`
+* Server: http://localhost:8000/
+* Search Engine: http://localhost:8001/api/
+* Crawl Extractors: http://localhost:8002/api/
+* Client: http://localhost:8080
 
 En cualquier caso, las aplicaciones mostraran un mensaje al comenzar su ejecución ya sea indicando que workers están activos o en que puerto estan escuchando, esta es otra manera de verificar que las aplicaciones están ejecutando y lograron conectarse a la base de datos y RabbitMQ.
 
