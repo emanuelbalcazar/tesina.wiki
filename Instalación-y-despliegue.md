@@ -7,7 +7,7 @@
 * (Opcional) forever: `npm install -g forever`
 
 ### Instalar Python 3
-El proyecto hace uso de python 3 para el funcionamiento del NLP, para ello debera tener instalador python 3 en su sistema.
+El proyecto hace uso de python 3.8 para el funcionamiento del NLP, para ello deberá instalarlo en su sistema.
 
 1. Instalar python 3: `apt-get install python3.8`
 2. Actualizar pip: `python3 -m pip install --upgrade pip`
@@ -69,8 +69,9 @@ Para verificar si las aplicaciones están ejecutando, acceda desde el navegador 
 * Server `http://127.0.0.1:8000/`
 * Search Engine `http://127.0.0.1:8001/api/`
 * Crawl Extractors `http://127.0.0.1:8002/api/`
+* Client ``http://localhost:8080`
 
-En cualquier caso, las aplicaciones mostraran un mensaje al comenzar su ejecución indicando que workers están activos, esta es otra manera de verificar que las aplicaciones están ejecutando y lograron conectarse a RabbitMQ.
+En cualquier caso, las aplicaciones mostraran un mensaje al comenzar su ejecución ya sea indicando que workers están activos o en que puerto estan escuchando, esta es otra manera de verificar que las aplicaciones están ejecutando y lograron conectarse a la base de datos y RabbitMQ.
 
 ## Configuraciones adicionales
 
