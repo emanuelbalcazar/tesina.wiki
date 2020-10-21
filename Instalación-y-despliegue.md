@@ -4,6 +4,7 @@
 * RabbitMQ [Página de descarga](https://bintray.com/rabbitmq/debian/rabbitmq-server)
 * PostgreSQL [Página de descarga](https://www.postgresql.org/download/)
 * AdonisJS [Página de descarga](https://adonisjs.com/)
+* VueJS [Página de descarga](https://cli.vuejs.org/guide/installation.html)
 * (Opcional) forever: `npm install -g forever`
 
 ### Instalar Python 3
