@@ -61,7 +61,7 @@ Si todos los datos fueron completados, las aplicaciones deberían poder ejecutar
 4. En el caso del nlp es diferente, debera moverse a la carpeta **nlp** y ejecutar los siguientes comandos:
 
 - Activar el virtualenv con: `source venv/bin/activate`
-- Instalar las dependencias con: `pip install`-r requirements.txt`
+- Instalar las dependencias con: `pip install -r requirements.txt`
 - Descargar las librerias y corpus necesarios con: `python download.py`
 
 5. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos.
