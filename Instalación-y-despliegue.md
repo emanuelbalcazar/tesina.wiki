@@ -15,7 +15,7 @@ El proyecto hace uso de python 3.8 para el funcionamiento del NLP, para ello deb
 3. Actualizar pip: `python3 -m pip install --upgrade pip`
 4. Instalar virtualenv: `pip3 install virtualenv`
 5. En la carpeta `nlp` crear el virtualenv con el comando: `virtualenv venv`
-6. En caso de error "setuptools pip failed with error code 1` error" ejecutar: `pip3 install --upgrade setuptools` 
+6. En caso de error "setuptools pip failed with error code ` error" ejecutar: `pip3 install --upgrade setuptools` 
 
 ## Preparación
 
