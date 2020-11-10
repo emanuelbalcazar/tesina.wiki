@@ -97,3 +97,15 @@ Al seguir todos los pasos previos, el servidor creará en la base de datos una t
 * [scheduleOnStart] - ¿Iniciar planificador al iniciar el servidor? - esta configuración le permite habilitar o deshabilitar el planificador al iniciar el servidor.
 * [scheduleEvery] - Periodicidad del planificador para el envió de ecuaciones - indica en forma de notación crontab cada cuanto el planificador debe enviar las ecuaciones a RabbitMQ para ser ejecutadas, por defecto el planificador debe ejecutar una vez al día cuando los workers hayan acabado su cuota diaria de requests.
 * [nextDayCron] - Notacion Cron de ejecución una vez por día - notación que indica en formato de crontab cuando es una ejecución diaria, solo se guarda en caso de necesitar reemplazar el valor del [scheduleEvery] pero por el momento no se hace uso de esta configuración.
+
+## NLP
+
+El modulo de procesamiento de lenguaje general funciona de manera separada al resto de los componentes ya que no se integra al circuito de RabbitMQ. Para ejecutarlo debera hacer los siguientes pasos:
+
+1. Moverse a la carpeta nlp: `cd nlp`
+2. Activar el virtualenv: `source venv/bin/activate`
+3. Ejecutar el modulo principal con: `python main.py`
+
+El proceso comenzará a recuperar los articulos que NO fueron procesados desde la base de datos y los ira normalizando y persistiendo en la tabla de `normalized_articles` de la base de datos. Cada fila insertada contiene el texto resultante de la normalización asi como los pasos intermedios en cada columna.
+
+Al finalizar el proceso deberia tener la misma cantidad de articulos normalizados como articulos extraidos en su base de datos.
