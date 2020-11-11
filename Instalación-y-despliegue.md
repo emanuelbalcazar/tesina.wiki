@@ -106,6 +106,8 @@ El modulo de procesamiento de lenguaje general funciona de manera separada al re
 2. Activar el virtualenv: `source venv/bin/activate`
 3. Ejecutar el modulo principal con: `python main.py`
 
-El proceso comenzará a recuperar los articulos que NO fueron procesados desde la base de datos y los ira normalizando y persistiendo en la tabla de `normalized_articles` de la base de datos. Cada fila insertada contiene el texto resultante de la normalización asi como los pasos intermedios en cada columna.
+El proceso comenzará a recuperar los artículos que NO fueron procesados desde la base de datos y los ira normalizando y persistiendo en la tabla de `normalized_articles` de la base de datos. Cada fila insertada contiene el texto resultante de la normalización así como los pasos intermedios en cada columna.
 
-Al finalizar el proceso deberia tener la misma cantidad de articulos normalizados como articulos extraidos en su base de datos.
+Al finalizar el proceso debería tener la misma cantidad de artículos normalizados como artículos extraídos en su base de datos.
+
+AVISO: este proceso puede demorar bastante tiempo, se normalizan aproximadamente 10 artículos por minuto.
