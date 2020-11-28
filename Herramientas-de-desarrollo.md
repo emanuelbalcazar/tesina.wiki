@@ -15,3 +15,6 @@ El desarrollo del sistema se realizó con las siguientes tecnologías:
 - PostgresSQL 12.4
 
 - DBeaver (cliente de postgres) 6.2.0
+
+- Sistema operativo: Ubuntu desktop 20.4 64-bits
+
