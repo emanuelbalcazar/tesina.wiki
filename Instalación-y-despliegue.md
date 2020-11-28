@@ -62,6 +62,7 @@ Las aplicaciones hacen uso de RabbitMQ para comunicarse entre si, para ello debe
 - Descargar las librerias y corpus necesarios con: `python download.py`
 
 - Configurar archivos .env
+
 Crear el archivo .env en las carpetas `server`, `client`, `search-engine` y `crawl-extractors`, utilizar el archivo `.env.example` como ejemplo completando los datos indicados incluyendo los parametros de conexión a la base de datos, conexión a RabbitMQ y claves de Google CSE previamente obtenidas.
 Si todos los datos fueron completados, las aplicaciones deberían poder ejecutarse sin problemas.
 
