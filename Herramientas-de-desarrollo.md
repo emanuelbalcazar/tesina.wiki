@@ -6,6 +6,8 @@ El desarrollo del sistema se realizó con las siguientes tecnologías:
 
 - AdonisJS 4.0.12
 
+- VueJS 4.3.1
+
 - RabbitMQ 3.8.2
 
 - Control de versiones: github
