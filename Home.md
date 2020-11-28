@@ -6,10 +6,21 @@ Bienvenido a la wiki del sistema de Extracción, Análisis y Procesamiento Autom
 
 2. [Instalación y despliegue](https://github.com/emanuelbalcazar/tesina/wiki/Instalación-y-despliegue)
 
-3. [Arquitectura](https://github.com/emanuelbalcazar/tesina/wiki/Arquitectura)
+3. [Script tesina.sh](https://github.com/emanuelbalcazar/tesina/wiki/Script-tesina.sh)
 
-4. Componentes del sistema (completar con cada sub-aplicacion)
+4. [Herramientas de desarrollo](https://github.com/emanuelbalcazar/tesina/wiki/Herramientas-de-desarrollo)
 
-5. [Script tesina.sh](https://github.com/emanuelbalcazar/tesina/wiki/Script-tesina.sh)
+5. [Arquitectura](https://github.com/emanuelbalcazar/tesina/wiki/Arquitectura)
 
-6. Guía de desarrollo (que debo hacer si quiero agregar nuevos componentes)
+6. Aplicación servidor
+
+7. Aplicación cliente
+
+8. Aplicación NLP
+
+9. Aplicación buscador
+
+10. Aplicación extractor
+
+11. Guía de desarrollo (que debo hacer si quiero agregar nuevos componentes)
+ 
