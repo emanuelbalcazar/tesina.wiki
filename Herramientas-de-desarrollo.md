@@ -8,7 +8,7 @@ El desarrollo del sistema se realizó con las siguientes tecnologías:
 
 - RabbitMQ 3.8.2
 
-- Repositorio de codigo fuente: github
+- Control de versiones: github
 
 - Editor de codigo: Visual Studio Code + plugins
 
