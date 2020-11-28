@@ -50,10 +50,6 @@ Las aplicaciones hacen uso de RabbitMQ para comunicarse entre si, para ello debe
 2. Verificar que efectivamente el virtualhost fue creado con: `rabbitmqctl list_vhosts`
 3. Agregar el usuario de RabbitMQ por defecto al virtualhost con todos los permisos: `rabbitmqctl set_permissions -p tesina guest ".*" ".*" ".*"`
 
-### Configurar archivos .env
-Crear el archivo .env en las carpetas `server`, `client`, `search-engine` y `crawl-extractors`, utilizar el archivo `.env.example` como ejemplo completando los datos indicados incluyendo los parametros de conexión a la base de datos, conexión a RabbitMQ y claves de Google CSE previamente obtenidas.
-Si todos los datos fueron completados, las aplicaciones deberían poder ejecutarse sin problemas.
-
 ## Instalación
 
 1. Clonar el proyecto `https://github.com/emanuelbalcazar/tesina.git`.
@@ -65,7 +61,11 @@ Si todos los datos fueron completados, las aplicaciones deberían poder ejecutar
 - Instalar las dependencias con: `pip install -r requirements.txt`
 - Descargar las librerias y corpus necesarios con: `python download.py`
 
-5. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos.
+- Configurar archivos .env
+Crear el archivo .env en las carpetas `server`, `client`, `search-engine` y `crawl-extractors`, utilizar el archivo `.env.example` como ejemplo completando los datos indicados incluyendo los parametros de conexión a la base de datos, conexión a RabbitMQ y claves de Google CSE previamente obtenidas.
+Si todos los datos fueron completados, las aplicaciones deberían poder ejecutarse sin problemas.
+
+5. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos (asegurarse de que los .env sean correctos).
 6. Ejecutar el comando `./tesina.sh seed` para cargar la base de datos con los datos iniciales necesarios para el funcionamiento de las aplicaciones.
 
 ## Despliegue
