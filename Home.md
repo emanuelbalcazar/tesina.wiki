@@ -12,7 +12,7 @@ Bienvenido a la wiki del sistema de Extracción, Análisis y Procesamiento Autom
 
 5. [Arquitectura](https://github.com/emanuelbalcazar/tesina/wiki/Arquitectura)
 
-6. Aplicación servidor
+6. [Aplicación servidor](https://github.com/emanuelbalcazar/tesina/wiki/Aplicación-servidor)
 
 7. Aplicación cliente
 
