@@ -10,7 +10,7 @@ Bienvenido a la wiki del sistema de Extracción, Análisis y Procesamiento Autom
 
 4. [Herramientas de desarrollo](https://github.com/emanuelbalcazar/tesina/wiki/Herramientas-de-desarrollo)
 
-5. [Arquitectura](https://github.com/emanuelbalcazar/tesina/wiki/Arquitectura)
+5. [Arquitectura](https://github.com/emanuelbalcazar/tesina/wiki/Arquitectura) (sin completar)
 
 6. [Aplicación servidor](https://github.com/emanuelbalcazar/tesina/wiki/Aplicación-servidor)
 
