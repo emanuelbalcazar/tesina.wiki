@@ -109,6 +109,8 @@ El modulo de procesamiento de lenguaje general funciona de manera separada al re
 
 El proceso comenzará a recuperar los artículos que NO fueron procesados desde la base de datos y los ira normalizando y persistiendo en la tabla de `normalized_articles` de la base de datos. Cada fila insertada contiene el texto resultante de la normalización así como los pasos intermedios en cada columna.
 
+También puede dejarlo ejecutando en background con: `nohup python main.py`
+
 Al finalizar el proceso debería tener la misma cantidad de artículos normalizados como artículos extraídos en su base de datos.
 
 AVISO: este proceso puede demorar bastante tiempo, se normalizan aproximadamente 10 artículos por minuto.
