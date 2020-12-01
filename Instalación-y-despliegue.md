@@ -66,8 +66,9 @@ Las aplicaciones hacen uso de RabbitMQ para comunicarse entre si, para ello debe
 Crear el archivo .env en las carpetas `server`, `client`, `search-engine` y `crawl-extractors`, utilizar el archivo `.env.example` como ejemplo completando los datos indicados incluyendo los parametros de conexión a la base de datos, conexión a RabbitMQ y claves de Google CSE previamente obtenidas.
 Si todos los datos fueron completados, las aplicaciones deberían poder ejecutarse sin problemas.
 
-6. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos (asegurarse de que los .env sean correctos).
-7. Ejecutar el comando `./tesina.sh seed` para cargar la base de datos con los datos iniciales necesarios para el funcionamiento de las aplicaciones.
+6. Configurar los parámetros de conexión del NLP en `nlp/configuration.ini` modificando los datos que sean necesarios para permitir la conexión a la base de datos.
+7. Ejecutar el comando `./tesina.sh migrate` para crear las tablas en la base de datos (asegurarse de que los .env sean correctos).
+8. Ejecutar el comando `./tesina.sh seed` para cargar la base de datos con los datos iniciales necesarios para el funcionamiento de las aplicaciones.
 
 ## Despliegue
 
