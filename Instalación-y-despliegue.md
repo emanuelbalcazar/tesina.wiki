@@ -74,7 +74,7 @@ Si todos los datos fueron completados, las aplicaciones deberían poder ejecutar
 
 1. Ejecutar el comando `./tesina.sh forever:startall` para levantar todas las aplicaciones con forever.
 2. (Opcional) si no desea usar forever, puede ejecutar `npm start` en las carpetas `crawl-extractors`, `search-engine`, `server` y `client`.
-3. Para ejecutar el proceso de NLP ver en las siguiente sección.
+3. Para ejecutar el proceso de NLP ver en la siguiente sección.
 
 ## NLP
 
@@ -84,14 +84,14 @@ El modulo de procesamiento de lenguaje general funciona de manera separada al re
 2. Activar el virtualenv: `source venv/bin/activate`
 3. Ejecutar el modulo principal con: `python main.py`
 
-El proceso comenzará a recuperar los artículos que NO fueron procesados desde la base de datos y los ira normalizando y persistiendo en la tabla de `normalized_articles` de la base de datos. Cada fila insertada contiene el texto resultante de la normalización así como los pasos intermedios en cada columna.
+El proceso comenzará a recuperar los artículos que NO fueron procesados desde la base de datos y los ira normalizando y persistiendo en la tabla de `normalized_articles` en la base de datos. Cada fila insertada contiene el texto resultante de la normalización así como los pasos intermedios en cada columna.
 Al finalizar el proceso debería tener la misma cantidad de artículos normalizados como artículos extraídos en su base de datos.
 
-AVISO: este proceso puede demorar bastante tiempo, se normalizan aproximadamente 10 artículos por minuto.
+**AVISO**: este proceso puede demorar bastante tiempo, se normalizan aproximadamente 10 artículos por minuto.
 
 ### Usando screen
 
-Probablemente, usted desee dejar ejecutando el proceso en background, para ello utilizaremos screen.
+Probablemente, usted quiera dejar ejecutando el proceso en background, para ello utilizaremos screen.
 
 1. Instalar screen: `apt-get install screen`
 2. Moverse a la carpeta de NLP: `cd nlp`
