@@ -73,6 +73,33 @@ Si todos los datos fueron completados, las aplicaciones deberían poder ejecutar
 
 1. Ejecutar el comando `./tesina.sh forever:startall` para levantar todas las aplicaciones con forever.
 2. (Opcional) si no desea usar forever, puede ejecutar `npm start` en las carpetas `crawl-extractors`, `search-engine`, `server` y `client`.
+3. Para ejecutar el proceso de NLP ver en las siguiente sección.
+
+## NLP
+
+El modulo de procesamiento de lenguaje general funciona de manera separada al resto de los componentes ya que no se integra al circuito de RabbitMQ. Para ejecutarlo debera hacer los siguientes pasos:
+
+1. Moverse a la carpeta nlp: `cd nlp`
+2. Activar el virtualenv: `source venv/bin/activate`
+3. Ejecutar el modulo principal con: `python main.py`
+
+El proceso comenzará a recuperar los artículos que NO fueron procesados desde la base de datos y los ira normalizando y persistiendo en la tabla de `normalized_articles` de la base de datos. Cada fila insertada contiene el texto resultante de la normalización así como los pasos intermedios en cada columna.
+Al finalizar el proceso debería tener la misma cantidad de artículos normalizados como artículos extraídos en su base de datos.
+
+AVISO: este proceso puede demorar bastante tiempo, se normalizan aproximadamente 10 artículos por minuto.
+
+### Usando screen
+
+Probablemente, usted desee dejar ejecutando el proceso en background, para ello utilizaremos screen.
+
+1. Instalar screen: `apt-get install screen`
+2. Moverse a la carpeta de NLP: `cd nlp`
+3. Escribir el comando screen: `screen` para entrar en la consola de screen.
+4. Activar el entorno virtual con: `source venv/bin/activate`
+5. Ejecutar el archivo main: `python main.py`
+6. Salir de screen presionando las teclas: `ctrl` + `A` + `D` al mismo tiempo, a partir de este punto puede cerrar su consola principal.
+7. Escriba el comando: `screen -ls` para comprobar que la consola de screen quedo en background
+8. Si desea retomar la consola, escriba: `screen -r`
 
 ## Verificación
 
@@ -99,18 +126,3 @@ Al seguir todos los pasos previos, el servidor creará en la base de datos una t
 * [scheduleEvery] - Periodicidad del planificador para el envió de ecuaciones - indica en forma de notación crontab cada cuanto el planificador debe enviar las ecuaciones a RabbitMQ para ser ejecutadas, por defecto el planificador debe ejecutar una vez al día cuando los workers hayan acabado su cuota diaria de requests.
 * [nextDayCron] - Notacion Cron de ejecución una vez por día - notación que indica en formato de crontab cuando es una ejecución diaria, solo se guarda en caso de necesitar reemplazar el valor del [scheduleEvery] pero por el momento no se hace uso de esta configuración.
 
-## NLP
-
-El modulo de procesamiento de lenguaje general funciona de manera separada al resto de los componentes ya que no se integra al circuito de RabbitMQ. Para ejecutarlo debera hacer los siguientes pasos:
-
-1. Moverse a la carpeta nlp: `cd nlp`
-2. Activar el virtualenv: `source venv/bin/activate`
-3. Ejecutar el modulo principal con: `python main.py`
-
-El proceso comenzará a recuperar los artículos que NO fueron procesados desde la base de datos y los ira normalizando y persistiendo en la tabla de `normalized_articles` de la base de datos. Cada fila insertada contiene el texto resultante de la normalización así como los pasos intermedios en cada columna.
-
-También puede dejarlo ejecutando en background con: `nohup python main.py`
-
-Al finalizar el proceso debería tener la misma cantidad de artículos normalizados como artículos extraídos en su base de datos.
-
-AVISO: este proceso puede demorar bastante tiempo, se normalizan aproximadamente 10 artículos por minuto.
